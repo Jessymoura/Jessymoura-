@@ -14,7 +14,7 @@ Acredito que cada desafio é uma oportunidade de crescimento. Meu objetivo é ev
 
 Estou no início da minha jornada, mas tenho muita dedicação, curiosidade e vontade de aprender.
 
-MEUS PTOJETOS 
+MEUS PROJETOS 
 
 Aqui você encontrará alguns dos meus projetos desenvolvidos durante minha jornada de aprendizado em Desenvolvimento Front-end.
 
